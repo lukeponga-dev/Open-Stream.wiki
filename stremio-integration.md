@@ -1,0 +1,31 @@
+# Stremio integration
+
+Open Stream is an independent Stremio-compatible client. It does not require a separate Open Stream account.
+
+## Authentication and synchronisation
+
+1. Open **Profile** and sign in with existing Stremio credentials. The registration action opens the official sign-up page.
+2. **Continue with Facebook** initiates the external Stremio sign-in flow. Complete it in the browser and return to the app; do not enter a Facebook password into Open Stream.
+3. The app attempts to restore the saved session at startup. Account-session secrets are stored through Windows Credential Locker.
+4. Choose **Sync account** to synchronise account collections. The add-ons page also exposes a sync action.
+
+Account add-ons and library collections are persisted per account. Local viewing progress is separate from the account library.
+
+## Provider resources
+
+`StremioAddonClient` retrieves manifests and requests catalogue, metadata and stream resources. Configured URLs can contain path prefixes and query parameters: the client replaces only the manifest path, retains query parameters, and escapes identifiers. The manifest is checked for resource support before making calls.
+
+For metadata, the built-in Cinemeta provider is tried first. If metadata is missing, or a series lacks episode metadata, configured metadata and stream providers are queried concurrently. A complete matching response is preferred in configured provider order; a partial response can be retained when completeness is unavailable. Pending removed providers are excluded. An individual provider failure does not imply that every provider failed; caller cancellation is propagated.
+
+The details view selects the appropriate movie or episode identifier, streams results progressively where available, deduplicates candidates and filters unsupported sources.
+
+## Resilient collection sync
+
+- Pending provider removals take precedence over downloaded account add-ons.
+- Existing local sources are retained when their manifest is temporarily unreachable. Providers are classified independently.
+- Cancellation is checked before persisting collections; pending removals are cleared only after the required remote update succeeds.
+- Library sync is serialised, deduplicates remote records by ID and retains local additions/removals as pending revisions until acknowledged.
+- When an upload completes, only revisions included in that sync are acknowledged, so edits made while the network request was in flight are retained.
+- The cached library refreshes when opened, when account collections refresh and when returning from details. Its empty-state notice reflects the populated collection.
+
+These operations depend on the user account, providers and network. They do not guarantee complete metadata, availability, sign-in success or playback compatibility. See [Troubleshooting](https://github.com/lukeponga-dev/Open-Stream/wiki/troubleshooting) and [Testing](https://github.com/lukeponga-dev/Open-Stream/wiki/testing).
