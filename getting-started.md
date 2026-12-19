@@ -1,10 +1,10 @@
 # Getting started
 
-Open Stream brings compatible media providers into a controller-friendly interface on Windows and Xbox. You do not need a separate Open Stream account.
+Open Stream brings compatible media providers into a controller-friendly interface targeting Windows and Xbox. You do not need a separate Open Stream account.
 
 ## 1. Install and launch
 
-Use an available signed release or approved test installation of Open Stream for your device. If you are working from source, use the [developer setup guide](https://github.com/lukeponga-dev/Open-Stream/wiki/setup-build). Availability in the Microsoft Store may vary by release and platform; the development build is not a guarantee of Store availability.
+Start with the [Installation guide](https://github.com/lukeponga-dev/Open-Stream/wiki/installation) for Windows or Xbox. Use an available signed release or approved test installation. Store availability and current Xbox hardware compatibility are not independently verified.
 
 ## 2. Set up your providers
 

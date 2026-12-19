@@ -1,6 +1,8 @@
 ## [Home](https://github.com/lukeponga-dev/Open-Stream/wiki/Home)
 
 ### User guides
+- [Installation](https://github.com/lukeponga-dev/Open-Stream/wiki/installation)
+- [Screenshots](https://github.com/lukeponga-dev/Open-Stream/wiki/screenshots)
 - [Getting started](https://github.com/lukeponga-dev/Open-Stream/wiki/getting-started)
 - [Features](https://github.com/lukeponga-dev/Open-Stream/wiki/features)
 - [Add-ons and accounts](https://github.com/lukeponga-dev/Open-Stream/wiki/add-ons)

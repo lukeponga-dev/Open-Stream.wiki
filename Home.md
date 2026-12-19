@@ -2,10 +2,24 @@
 
 Welcome to Open Stream, an independent media discovery and playback app by Kiwi Cloud for Windows and Xbox. Start with the user guides if you want to watch media, or use the developer guides to build and contribute.
 
+## Install Open Stream
+
+**[Installation guide](https://github.com/lukeponga-dev/Open-Stream/wiki/installation)** · [Check Microsoft Store availability](https://apps.microsoft.com/detail/9MTFZRW9BB6L) | [GitHub Releases](https://github.com/lukeponga-dev/Open-Stream/releases)
+
+New here? Follow [Getting started](https://github.com/lukeponga-dev/Open-Stream/wiki/getting-started) after installation.
+
+**Current verification:** Windows x64 Debug compile-only build and four core regression suites passed. Physical Xbox, live playback and signed release validation are pending. Store availability is not confirmed. [View the full testing record](https://github.com/lukeponga-dev/Open-Stream/wiki/testing).
+
+![Open Stream home screen reference](https://raw.githubusercontent.com/lukeponga-dev/Open-Stream/fcb30e817124e93079acc488afee9bd365683f93/Open%20Stream/images/homepage.png)
+
+*Earlier Windows development screenshot; not a verified Xbox capture. [View more screenshots](https://github.com/lukeponga-dev/Open-Stream/wiki/screenshots).*
+
 ## User guides
 
 | Guide | What you will learn |
 | --- | --- |
+| [Installation](https://github.com/lukeponga-dev/Open-Stream/wiki/installation) | Windows and Xbox installation paths and availability |
+| [Screenshots](https://github.com/lukeponga-dev/Open-Stream/wiki/screenshots) | Reference images from the development interface |
 | [Getting started](https://github.com/lukeponga-dev/Open-Stream/wiki/getting-started) | Set up the app, sign in, browse and play your first title |
 | [Features](https://github.com/lukeponga-dev/Open-Stream/wiki/features) | What the app currently provides |
 | [Add-ons and accounts](https://github.com/lukeponga-dev/Open-Stream/wiki/add-ons) | Configure compatible providers and synchronise your library |
